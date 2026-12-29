@@ -75,7 +75,11 @@ body{background-image:radial-gradient(#44475a 1px,transparent 1px);background-si
 .pile .project{box-shadow:0 10px 0 #191a21, 0 0 0 1px #44475a}
 .pile:nth-child(1){z-index:1}.pile:nth-child(2){z-index:2}.pile:nth-child(3){z-index:3}
 @media (max-width:760px){.pile{position:static;margin-bottom:18px}}
-.shot-img{padding:0;min-height:0;border-style:solid;overflow:hidden;background:#282a36}.shot-img img{display:block;width:100%;height:auto}</style>
+.shot-img{padding:0;min-height:0;border-style:solid;overflow:hidden;background:#282a36}.shot-img img{display:block;width:100%;height:auto}.shot-img{cursor:zoom-in;position:relative}.shot-img::after{content:'Ampliar';position:absolute;right:10px;bottom:10px;background:rgba(40,42,54,.85);color:#f8f8f2;font-size:.75rem;padding:4px 10px;border-radius:99px;font-family:'Fira Code',monospace}
+#lb{position:fixed;inset:0;background:rgba(25,26,33,.92);display:none;align-items:center;justify-content:center;z-index:200;padding:24px;cursor:zoom-out}
+#lb.open{display:flex}#lb img{max-width:100%;max-height:100%;width:auto;height:auto;image-rendering:auto;border-radius:8px;box-shadow:0 0 0 2px #bd93f9}
+#lb button{position:absolute;top:14px;right:18px;background:#bd93f9;color:#282a36;border:0;border-radius:8px;padding:6px 12px;font:700 .9rem 'Fira Code',monospace;cursor:pointer}
+</style>
 </head>
 <body class="theme-02-dracula">
 
@@ -111,7 +115,7 @@ body{background-image:radial-gradient(#44475a 1px,transparent 1px);background-si
 
 <section id="portfolio"><div class="wrap">
 <h2 class="reveal">Portfólio</h2>
-<div class="pile-wrap"><div class="pile" style="--i:0"><article class="card project"><span class="tag">Site institucional</span><h3>Site profissional · Psicóloga Izadora</h3><div class="shot shot-img"><img src="img/izadora.jpg" alt="Captura do site da psicóloga Izadora Lima" loading="lazy"></div><p class="prob"><strong>Problema:</strong> pacientes que procuram uma psicóloga precisam de informações claras e de um caminho direto para entrar em contato.</p><p class="val"><strong>Resultado:</strong> apresenta o trabalho e os serviços da profissional e cria um canal de contato direto para novos pacientes.</p><a class="more" href="https://site-iza-eight.vercel.app/" target="_blank" rel="noopener">Acessar o site →</a></article></div><div class="pile" style="--i:1"><article class="card project"><span class="tag">SaaS · Restaurantes</span><h3>Sistema de gestão para restaurantes</h3><div class="shot shot-img"><img src="img/saas.jpg" alt="Captura do sistema para restaurantes, com dados de demonstração" loading="lazy"></div><p class="prob"><strong>Problema:</strong> pedidos anotados à mão, comandas que se perdem e controle manual de estoque e caixa tomam tempo da equipe.</p><p class="val"><strong>Resultado:</strong> o cliente faz o pedido pelo QR Code da mesa, a cozinha recebe em tempo real, o estoque é baixado pela ficha técnica e caixa e financeiro ficam no mesmo lugar.</p></article></div><div class="pile" style="--i:2"><article class="card project"><span class="tag">Sistema de gestão · Comercial</span><h3>Gestão comercial de propostas e pedidos · SistEli</h3><div class="shot shot-img"><img src="img/sisteli.jpg" alt="Captura da proposta no SistEli, com dados fictícios" loading="lazy"></div><p class="prob"><strong>Problema:</strong> propostas e pedidos feitos à mão, descontos aplicados manualmente e documentos sem padrão atrapalham o dia a dia comercial.</p><p class="val"><strong>Resultado:</strong> propostas e pedidos organizados em um só lugar, com cálculo automático de descontos e comissões, PDF gerado com um clique e opções de seleção e exclusão. Em uso pelo representante comercial.</p></article></div></div>
+<div class="pile-wrap"><div class="pile" style="--i:0"><article class="card project"><span class="tag">Site institucional</span><h3>Site profissional · Psicóloga Izadora</h3><div class="shot shot-img" data-full="img/izadora.jpg" role="button" tabindex="0" aria-label="Ampliar: Captura do site da psicóloga Izadora Lima"><img src="img/izadora.jpg" alt="Captura do site da psicóloga Izadora Lima" loading="lazy"></div><p class="prob"><strong>Problema:</strong> pacientes que procuram uma psicóloga precisam de informações claras e de um caminho direto para entrar em contato.</p><p class="val"><strong>Resultado:</strong> apresenta o trabalho e os serviços da profissional e cria um canal de contato direto para novos pacientes.</p><a class="more" href="https://site-iza-eight.vercel.app/" target="_blank" rel="noopener">Acessar o site →</a></article></div><div class="pile" style="--i:1"><article class="card project"><span class="tag">SaaS · Restaurantes</span><h3>Sistema de gestão para restaurantes</h3><div class="shot shot-img" data-full="img/saas.png" role="button" tabindex="0" aria-label="Ampliar: Captura do sistema para restaurantes, com dados de demonstração"><img src="img/saas.png" alt="Captura do sistema para restaurantes, com dados de demonstração" loading="lazy"></div><p class="prob"><strong>Problema:</strong> pedidos anotados à mão, comandas que se perdem e controle manual de estoque e caixa tomam tempo da equipe.</p><p class="val"><strong>Resultado:</strong> o cliente faz o pedido pelo QR Code da mesa, a cozinha recebe em tempo real, o estoque é baixado pela ficha técnica e caixa e financeiro ficam no mesmo lugar.</p></article></div><div class="pile" style="--i:2"><article class="card project"><span class="tag">Sistema de gestão · Comercial</span><h3>Gestão comercial de propostas e pedidos · SistEli</h3><div class="shot shot-img" data-full="img/sisteli.png" role="button" tabindex="0" aria-label="Ampliar: Captura da proposta no SistEli, com dados fictícios"><img src="img/sisteli.png" alt="Captura da proposta no SistEli, com dados fictícios" loading="lazy"></div><p class="prob"><strong>Problema:</strong> propostas e pedidos feitos à mão, descontos aplicados manualmente e documentos sem padrão atrapalham o dia a dia comercial.</p><p class="val"><strong>Resultado:</strong> propostas e pedidos organizados em um só lugar, com cálculo automático de descontos e comissões, PDF gerado com um clique e opções de seleção e exclusão. Em uso pelo representante comercial.</p></article></div></div>
 </div></section>
 
 <section id="processo"><div class="wrap">
@@ -162,5 +166,18 @@ if(r.ok){avisar('Recebido! Respondo em até 24h.');form.reset();}else{throw new 
 catch(err){avisar('Não consegui enviar agora. Chame no WhatsApp: (62) 99540-8154');}});
 </script>
 
+<div id="lb" aria-hidden="true"><button type="button" aria-label="Fechar">Fechar ✕</button><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lb'),li=lb.querySelector('img');
+function open(src,alt){li.src=src;li.alt=alt;lb.classList.add('open');lb.setAttribute('aria-hidden','false');}
+function close(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');}
+document.querySelectorAll('.shot-img[data-full]').forEach(function(el){
+ el.addEventListener('click',function(){open(el.dataset.full,el.querySelector('img').alt);});
+ el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el.dataset.full,el.querySelector('img').alt);}});
+});
+lb.addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
 </body>
 </html>
