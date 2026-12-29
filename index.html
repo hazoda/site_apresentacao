@@ -49,6 +49,8 @@ input,textarea{font:inherit;padding:12px;border-radius:var(--radius);border:var(
 .links{font-size:1.05rem}
 .socials{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px 24px}
 .socials a{display:inline-flex;align-items:center;gap:8px}
+.shot{display:grid;place-items:center;min-height:130px;margin:0 0 14px;border:1px dashed var(--accent2);border-radius:var(--radius);color:var(--muted);font-family:var(--font-head);font-size:.85rem;text-align:center;padding:12px}
+.project .prob,.project .val{font-size:.95rem}
 .socials svg{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .links a{color:var(--accent);text-decoration:none;font-weight:600}
 footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.9rem;border-top:var(--navborder)}
@@ -67,6 +69,12 @@ body{background-image:radial-gradient(#44475a 1px,transparent 1px);background-si
 .hero h1{color:#fff}
 .btn-ghost{border:1px solid var(--accent2)}
 
+
+.pile-wrap{display:grid;gap:0;padding-bottom:40px}
+.pile{position:sticky;top:calc(110px + var(--i) * 22px);margin-bottom:26px}
+.pile .project{box-shadow:0 10px 0 #191a21, 0 0 0 1px #44475a}
+.pile:nth-child(1){z-index:1}.pile:nth-child(2){z-index:2}.pile:nth-child(3){z-index:3}
+@media (max-width:760px){.pile{position:static;margin-bottom:18px}}
 </style>
 </head>
 <body class="theme-02-dracula">
@@ -103,11 +111,8 @@ body{background-image:radial-gradient(#44475a 1px,transparent 1px);background-si
 
 <section id="portfolio"><div class="wrap">
 <h2 class="reveal">Portfólio</h2>
-<div class="grid">
-<article class="card project reveal"><span class="tag">SaaS</span><h3>SaaS para restaurantes</h3><p>Sistema em nuvem para organizar a rotina de restaurantes.</p></article>
-<article class="card project reveal"><span class="tag">Sistema de gestão</span><h3>SistEli</h3><p>Sistema de gestão para um representante comercial de materiais elétricos.</p></article>
-<article class="card project reveal"><span class="tag">Site</span><h3>Site da psicóloga Izadora</h3><p>Site para apresentar o trabalho da Izadora e facilitar o contato com novos pacientes.</p></article>
-</div></div></section>
+<div class="pile-wrap"><div class="pile" style="--i:0"><article class="card project"><span class="tag">Site institucional</span><h3>Site profissional · Psicóloga Izadora</h3><div class="shot">Prévia do site em breve</div><p class="prob"><strong>Problema:</strong> pacientes que procuram uma psicóloga precisam de informações claras e de um caminho direto para entrar em contato.</p><p class="val"><strong>Resultado:</strong> apresenta o trabalho e os serviços da profissional e cria um canal de contato direto para novos pacientes.</p><a class="more" href="https://site-iza-eight.vercel.app/" target="_blank" rel="noopener">Acessar o site →</a></article></div><div class="pile" style="--i:1"><article class="card project"><span class="tag">SaaS · Restaurantes</span><h3>Sistema de gestão para restaurantes</h3><div class="shot">Prévia do sistema em breve</div><p class="prob"><strong>Problema:</strong> pedidos anotados à mão, comandas que se perdem e controle manual de estoque e caixa tomam tempo da equipe.</p><p class="val"><strong>Resultado:</strong> o cliente faz o pedido pelo QR Code da mesa, a cozinha recebe em tempo real, o estoque é baixado pela ficha técnica e caixa e financeiro ficam no mesmo lugar.</p></article></div><div class="pile" style="--i:2"><article class="card project"><span class="tag">Sistema de gestão · Comercial</span><h3>Gestão comercial de propostas e pedidos · SistEli</h3><div class="shot">Prévia do sistema em breve</div><p class="prob"><strong>Problema:</strong> propostas e pedidos feitos à mão, descontos aplicados manualmente e documentos sem padrão atrapalham o dia a dia comercial.</p><p class="val"><strong>Resultado:</strong> propostas e pedidos organizados em um só lugar, com cálculo automático de descontos e comissões, PDF gerado com um clique e opções de seleção e exclusão. Em uso pelo representante comercial.</p></article></div></div>
+</div></section>
 
 <section id="processo"><div class="wrap">
 <h2 class="reveal">Processo</h2>
